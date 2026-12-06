@@ -1,0 +1,13 @@
+{
+  "_comment": "Map each cue kind to your own sound files (paths relative to this file). SYN:* sounds are generated in code.",
+  "pop":    { "files": ["sfx/pop_1.wav", "sfx/pop_2.wav"], "gain": -17, "maxlen": 0.6 },
+  "tick":   { "files": ["sfx/key_1.wav", "sfx/key_2.wav"], "gain": -21, "maxlen": 0.25 },
+  "click":  { "files": ["sfx/click_1.wav"], "gain": -16, "maxlen": 0.4 },
+  "whoosh": { "files": ["sfx/whoosh_1.wav", "sfx/whoosh_2.wav"], "gain": -19, "maxlen": 0.9 },
+  "hit":    { "files": ["sfx/hit_1.wav"], "gain": -16, "maxlen": 0.5 },
+  "xray":   { "files": ["sfx/scifi_1.wav"], "gain": -18, "maxlen": 1.2 },
+  "count":  { "files": ["sfx/beep_1.wav", "sfx/beep_2.wav"], "gain": -22, "maxlen": 0.5 },
+  "heart":  { "files": ["SYN:heart"], "gain": -18, "maxlen": 0.6 },
+  "ding":   { "files": ["SYN:ding"], "gain": -21, "maxlen": 0.9 },
+  "creak":  { "files": ["SYN:creak"], "gain": -19, "maxlen": 0.7 }
+}

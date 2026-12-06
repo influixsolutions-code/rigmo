@@ -1,0 +1,12 @@
+node_modules/
+out/
+__pycache__/
+*.mp4
+*.mov
+*.wav
+*.mp3
+audio/*/takes/
+audio/sfx/
+audio/sfx.json
+.env
+.env.*

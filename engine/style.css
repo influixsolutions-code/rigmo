@@ -1,0 +1,4 @@
+html,body{margin:0;padding:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:'Inter',system-ui,'Segoe UI Emoji',sans-serif;-webkit-font-smoothing:antialiased}
+.layer{position:absolute;inset:0;overflow:hidden;display:none}
+.abs{position:absolute}

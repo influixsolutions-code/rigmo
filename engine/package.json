@@ -1,0 +1,17 @@
+{
+  "name": "rigmo-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Procedural cel-shaded 3D mascot in three.js, rendered frame-by-frame with headless Chrome into 9:16 reels.",
+  "license": "MIT",
+  "scripts": {
+    "still": "node render.mjs --scene ex-squat --stills 0,0.6,1.2 --out out/stills",
+    "squat": "node render.mjs --scene ex-squat --from 0 --to 5 --out out/squat.mp4",
+    "rig-test": "node render.mjs --shot rig --from 0 --to 1.6 --out out/rig-test.mp4"
+  },
+  "dependencies": {
+    "puppeteer-core": "^23.11.1",
+    "three": "0.170.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "_comment": "Runs out of the box with no sound files: every kind uses a synthesised sound.",
+  "hit":   { "files": ["SYN:heart"], "gain": -16, "maxlen": 0.5 },
+  "pop":   { "files": ["SYN:ding"], "gain": -24, "maxlen": 0.4 },
+  "count": { "files": ["SYN:ding"], "gain": -26, "maxlen": 0.3 },
+  "heart": { "files": ["SYN:heart"], "gain": -18, "maxlen": 0.6 },
+  "ding":  { "files": ["SYN:ding"], "gain": -21, "maxlen": 0.9 },
+  "creak": { "files": ["SYN:creak"], "gain": -19, "maxlen": 0.7 }
+}
